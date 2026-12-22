@@ -1,0 +1,8 @@
+
+langchain
+langchain-ollama
+streamlit
+requests
+pandas
+python-dotenv
+pydantic
